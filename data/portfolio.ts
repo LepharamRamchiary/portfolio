@@ -1,5 +1,5 @@
 import type { StaticImageData } from "next/image";
-import developerPortraitHero from "@/src/assets/images/developer_portrait_hero_1797601424147.jpg";
+import developerPortraitHero from "@/src/assets/images/iam.png";
 import projectPharmacyPortal from "@/src/assets/images/project_pharmacy_portal_1797601426339.jpg";
 import projectJudixoPlatform from "@/src/assets/images/project_judixo_platform_1797601424729.jpg";
 import projectPortfolioShowcase from "@/src/assets/images/project_portfolio_showcase_1797601424179.jpg";
