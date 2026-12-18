@@ -6,14 +6,12 @@ import { ArrowDownRight, Check, Download, Facebook, Github, Linkedin } from 'luc
 import { portfolioData } from '@/data/portfolio';
 import { downloadResumePdf } from '@/lib/resume-pdf';
 
-function SocialIcon({ platform }: { platform: 'github' | 'linkedin' | 'facebook' }) {
+function SocialIcon({ platform }: { platform: 'github' | 'linkedin' }) {
   switch (platform) {
     case 'github':
       return <Github className="h-4 w-4" aria-hidden="true" />;
     case 'linkedin':
       return <Linkedin className="h-4 w-4" aria-hidden="true" />;
-    case 'facebook':
-      return <Facebook className="h-4 w-4" aria-hidden="true" />;
   }
 }
 
