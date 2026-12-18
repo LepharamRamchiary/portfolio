@@ -8,7 +8,7 @@ import projectFullstackCommerce from "@/src/assets/images/project_fullstack_comm
 export interface SocialLink {
   label: string;
   href: string;
-  platform: "github" | "linkedin" | "facebook";
+  platform: "github" | "linkedin";
 }
 
 export interface SkillCategory {
