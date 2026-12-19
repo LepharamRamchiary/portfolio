@@ -82,7 +82,7 @@ export const portfolioData = {
       },
     ] as SocialLink[],
     heroHighlights: [
-      { value: "2+ Years", label: "Full-Stack Production Engineering" },
+      { value: "1+ Years", label: "Full-Stack Production Engineering" },
       { value: "97%", label: "Peak Technical SEO Score" },
       { value: "25+", label: "Core Frameworks & Cloud Tools" },
       { value: "B.Tech", label: "CSE Graduate · JEC Assam 2023" },
