@@ -246,34 +246,6 @@ export const portfolioData = {
       githubUrl: "https://github.com/lepharam/appc-verification-portal",
     },
     {
-      id: "judixo-platform",
-      title: "Judixo Platform",
-      category: "Full Stack",
-      year: "2024",
-      featured: true,
-      summary:
-        "Structured multi-workflow web platform featuring modular analytics dashboards, clean data tables, and API-driven operations.",
-      description:
-        "Developed core frontend and backend workflows for the Judixo Platform, prioritizing clean information density, predictable client-side state management, and reliable API orchestration across desktop and tablet viewports.",
-      highlights: [
-        "Modular dashboard architecture with multi-view filtering, responsive data tables, and clear status workflows.",
-        "Unified REST API integration layer with robust client-side validation and error recovery.",
-        "Optimized asset delivery and component rendering for snappy sub-second view transitions.",
-      ],
-      technologies: [
-        "React.js",
-        "Next.js",
-        "Redux Toolkit",
-        "Express.js",
-        "PostgreSQL",
-        "Prisma",
-      ],
-      image: projectJudixoPlatform,
-      imageAlt: "Judixo Platform modern SaaS dashboard on a studio monitor",
-      liveUrl: "https://judixo.example.com",
-      githubUrl: "https://github.com/lepharam/judixo-platform",
-    },
-    {
       id: "personal-portfolio",
       title: "Personal Portfolio Website",
       category: "Frontend",
