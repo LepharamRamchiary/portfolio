@@ -1,7 +1,6 @@
 import type { StaticImageData } from "next/image";
 import developerPortraitHero from "@/src/assets/images/iam.png";
 import projectPharmacyPortal from "@/src/assets/images/project_pharmacy_portal_1797601426339.jpg";
-import projectJudixoPlatform from "@/src/assets/images/project_judixo_platform_1797601424729.jpg";
 import projectPortfolioShowcase from "@/src/assets/images/project_portfolio_showcase_1797601424179.jpg";
 import projectFullstackCommerce from "@/src/assets/images/project_fullstack_commerce_1797601423680.jpg";
 
@@ -65,7 +64,7 @@ export const portfolioData = {
       "I am a Full Stack Web Developer. I truly enjoy designing and building web applications that scale well and feel easy to use. I care about creating experiences that feel seamless. I like solving problems. I also focus on delivering solutions, all the way from frontend to backend.",
     email: "lepharamchiary@gmail.com",
     phone: "+91 91013 18307",
-    location: "Naharlagun, Arunachal Pradesh, India",
+    location: "At Crew Captivators Solutions Pvt. Ltd., Naharlagun, Arunachal Pradesh, India",
     portrait: developerPortraitHero,
     portraitAlt:
       "Studio portrait of Lepharam Ramchiary, Full Stack Web Developer",
