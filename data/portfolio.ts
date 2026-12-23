@@ -82,7 +82,7 @@ export const portfolioData = {
     ] as SocialLink[],
     heroHighlights: [
       { value: "1+ Years", label: "Full-Stack Production Engineering" },
-      { value: "97%", label: "Peak Technical SEO Score" },
+      { value: "95%", label: "Peak Technical SEO Score" },
       { value: "25+", label: "Core Frameworks & Cloud Tools" },
       { value: "B.Tech", label: "CSE Graduate · JEC Assam 2023" },
     ],
@@ -227,7 +227,7 @@ export const portfolioData = {
         "Engineered a production-grade public verification platform for the Arunachal Pradesh Pharmacy Council. The system streamlines pharmacist credential lookup, reduces manual verification bottlenecks, and adheres strictly to semantic accessibility and technical SEO best practices—achieving a 97% SEO audit score.",
       highlights: [
         "Instant registry search by license number and practitioner details with structured tabular results.",
-        "Achieved a 97% SEO performance score through semantic HTML, structured metadata, and fast page loads.",
+        "Achieved a 95% SEO performance score through semantic HTML, structured metadata, and fast page loads.",
         "Deployed and hardened on a Linux VPS behind Nginx with PM2 process supervision.",
       ],
       technologies: [
