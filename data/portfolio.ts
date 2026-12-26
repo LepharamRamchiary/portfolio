@@ -33,7 +33,7 @@ export interface ExperienceItem {
 export interface ProjectItem {
   id: string;
   title: string;
-  category: "Full Stack" | "Frontend";
+  category: "Full Stack" | "LLM" | "Backend" | "Frontend";
   year: string;
   summary: string;
   description: string;
@@ -228,7 +228,7 @@ export const portfolioData = {
       id: "appc-verification",
       title: "Arunachal Pradesh Pharmacy Council Verification Website",
       category: "Full Stack",
-      year: "2024",
+      year: "2025",
       featured: true,
       summary:
         "Official digital pharmacist registry and credential verification portal enabling instant public lookup, status validation, and high-visibility search performance.",
@@ -242,16 +242,19 @@ export const portfolioData = {
       technologies: [
         "Next.js",
         "TypeScript",
+        "JavaScript",
         "Node.js",
-        "MySQL",
+        "Express.js",
+        "MongoDB",
         "Tailwind CSS",
-        "Nginx",
+        "Postman",
+        "Vitest",
+        "VPS Hostinger",
       ],
       image: projectPharmacyPortal,
       imageAlt:
         "Arunachal Pradesh Pharmacy Council Verification Website displayed on a laptop",
-      liveUrl: "https://arunachalpharmacycouncil.example.com",
-      githubUrl: "https://github.com/lepharam/appc-verification-portal",
+      liveUrl: "https://www.appharmacycouncil.com",
     },
     {
       id: "personal-portfolio",
