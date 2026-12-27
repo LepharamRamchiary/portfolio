@@ -11,6 +11,7 @@ type FilterType = "All" | "Full Stack" | "LLM" | "Backend" | "Frontend";
 
 export function Projects() {
   const [filter, setFilter] = useState<FilterType>("All");
+  const [showAllProjects, setShowAllProjects] = useState(false);
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
     null,
   );
@@ -22,6 +23,9 @@ export function Projects() {
     filter === "All"
       ? projects
       : projects.filter((project) => project.category === filter);
+  const visibleProjects = showAllProjects
+    ? filteredProjects
+    : filteredProjects.slice(0, 4);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -94,7 +98,10 @@ export function Projects() {
                   <button
                     key={tab}
                     type="button"
-                    onClick={() => setFilter(tab)}
+                    onClick={() => {
+                      setFilter(tab);
+                      setShowAllProjects(false);
+                    }}
                     aria-pressed={isActive}
                     className={`min-h-9 rounded-md px-3.5 py-1.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${
                       isActive
@@ -111,8 +118,11 @@ export function Projects() {
         </Reveal>
 
         {/* Project Cards Grid */}
-        <div className="mt-12 grid gap-8 md:grid-cols-2">
-          {filteredProjects.map((project) => (
+        <div
+          id="project-cards"
+          className="mt-12 grid gap-8 md:grid-cols-2"
+        >
+          {visibleProjects.map((project) => (
             <article
               key={project.id}
               className="group flex flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900/70 dark:hover:border-zinc-700"
@@ -219,6 +229,19 @@ export function Projects() {
             </article>
           ))}
         </div>
+        {filteredProjects.length > 4 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAllProjects((showAll) => !showAll)}
+              aria-expanded={showAllProjects}
+              aria-controls="project-cards"
+              className="inline-flex cursor-pointer min-h-11 items-center justify-center rounded-lg border border-zinc-300 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-800 transition-colors hover:border-zinc-400 hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-600 dark:hover:bg-zinc-800"
+            >
+              {showAllProjects ? "Show fewer projects" : "View more projects"}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Project Case Study & Interactive Preview Modal */}
