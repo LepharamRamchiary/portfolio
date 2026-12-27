@@ -327,7 +327,8 @@ export const portfolioData = {
       year: "2026",
       summary:
         "Ask questions about your PDF documents using a local Retrieval-Augmented Generation (RAG) application. The application extracts text from PDFs, splits it into chunks, stores Gemini embeddings in Qdrant, and sends relevant chunks to Gemini when answering a question. A Streamlit page provides the user interface, while Inngest runs the longer ingestion and answer workflows.",
-      description: "",
+      description:
+        "An AI-powered application that allows users to upload PDF documents and ask questions using Google Gemini, RAG, and Qdrant for accurate, context-aware answers.",
       highlights: [
         "Developed an AI-powered PDF Question Answering application using Retrieval-Augmented Generation (RAG), enabling users to upload PDFs and ask questions in natural language.",
         " Implemented PDF text extraction, chunking, and Gemini-based embeddings to convert document content into searchable vector representations.",
@@ -350,6 +351,43 @@ export const portfolioData = {
         "Full Stack Inventory and Order Management Suite on a widescreen monitor",
       liveUrl: "https://community-guardian.onrender.com",
       githubUrl: "https://github.com/LepharamRamchiary/community_guardian",
+    },
+    {
+      id: "ai-healthcare",
+      title: "AI Healthcare Assistant",
+      category: "LLM",
+      year: "2026",
+      summary:
+        "An AI-powered healthcare assistant that provides general health information, wellness advice, and symptom guidance through empathetic conversations using Google Gemini AI.",
+
+      description:
+        "Developed an intelligent healthcare assistant web application using Google Gemini 1.5 Flash to provide conversational health guidance, personalized wellness suggestions, and general symptom information while encouraging professional medical consultation.",
+
+      highlights: [
+        "Developed an AI-powered healthcare chatbot using Google Gemini 1.5 Flash for real-time health conversations.",
+        "Implemented session-based context awareness to maintain conversation history and provide relevant responses.",
+        "Designed an empathetic conversational interface with general symptom guidance and wellness recommendations.",
+        "Integrated privacy-focused session management without permanently storing user conversations.",
+        "Built a fully responsive interface for seamless desktop and mobile experiences.",
+      ],
+
+      technologies: [
+        "Python",
+        "Flask",
+        "Google Gemini API",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Flask Sessions",
+        "Python-dotenv",
+        "Vercel",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "AI Healthcare Assistant conversational interface",
+
+      liveUrl: "https://healthcare-assistant-three.vercel.app",
+      githubUrl: "https://github.com/LepharamRamchiary/healthcare_assistant",
     },
   ] as ProjectItem[],
 
