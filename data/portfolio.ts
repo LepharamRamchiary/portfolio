@@ -573,6 +573,41 @@ export const portfolioData = {
       liveUrl: "https://explore-echo-rust.vercel.app",
       githubUrl: "https://github.com/LepharamRamchiary/ExploreEcho",
     },
+    {
+  id: "youtube-clone",
+  title: "YouTube Clone",
+  category: "Frontend",
+  year: "2024",
+
+  summary:
+    "A YouTube-inspired video streaming application that allows users to explore, search, and watch videos through an interactive interface powered by the YouTube Data API.",
+
+  description:
+    "Developed a responsive video streaming platform inspired by YouTube using React.js and Tailwind CSS. Integrated RapidAPI to fetch video data and provide users with an interactive experience for browsing, searching, and watching videos.",
+
+  highlights: [
+    "Developed a responsive YouTube-inspired video streaming interface using React.js.",
+    "Integrated RapidAPI with the YouTube Data API to fetch dynamic video content.",
+    "Implemented video search functionality for discovering relevant content.",
+    "Designed reusable UI components and responsive layouts using Tailwind CSS.",
+    "Created an interactive video browsing and playback experience.",
+    "Configured environment variables to securely manage API credentials.",
+  ],
+
+  technologies: [
+    "React.js",
+    "JavaScript",
+    "Tailwind CSS",
+    "RapidAPI",
+    "Netlify"
+  ],
+
+  image: projectFullstackCommerce,
+  imageAlt: "YouTube Clone video streaming application",
+
+  liveUrl: "https://incredible-naiad-ec220e.netlify.app",
+  githubUrl: "https://github.com/LepharamRamchiary/Youtube_Clone",
+},
   ] as ProjectItem[],
 
   education: {
