@@ -1,50 +1,52 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-import Image from 'next/image';
-import { ExternalLink, Eye, Github, X } from 'lucide-react';
-import { AnimatePresence, motion } from 'motion/react';
-import { Reveal } from '@/components/Reveal';
-import { portfolioData, type ProjectItem } from '@/data/portfolio';
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import { ExternalLink, Eye, Github, X } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
+import { Reveal } from "@/components/Reveal";
+import { portfolioData, type ProjectItem } from "@/data/portfolio";
 
-type FilterType = 'All' | 'Full Stack' | 'Frontend';
+type FilterType = "All" | "Full Stack" | "LLM" | "Backend" | "Frontend";
 
 export function Projects() {
-  const [filter, setFilter] = useState<FilterType>('All');
-  const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
+  const [filter, setFilter] = useState<FilterType>("All");
+  const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
+    null,
+  );
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
   const { projects } = portfolioData;
 
   const filteredProjects =
-    filter === 'All'
+    filter === "All"
       ? projects
       : projects.filter((project) => project.category === filter);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (e.key === "Escape") {
         setSelectedProject(null);
       }
     };
     if (selectedProject) {
-      document.addEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'hidden';
+      document.addEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "hidden";
     }
     return () => {
-      document.removeEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = '';
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "";
     };
   }, [selectedProject]);
 
   const handleLiveDemoClick = (project: ProjectItem) => {
-    if (project.liveUrl === '#home') {
-      const el = document.getElementById('home');
+    if (project.liveUrl === "#home") {
+      const el = document.getElementById("home");
       if (el) {
         const prefersReduced =
-          typeof window !== 'undefined' &&
-          window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+          typeof window !== "undefined" &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        el.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
       }
       return;
     }
@@ -67,8 +69,8 @@ export function Projects() {
                 Selected full-stack and frontend systems.
               </h2>
               <p className="mt-3 text-base text-zinc-600 dark:text-zinc-400">
-                Production portals, operational platforms, and interfaces engineered for speed,
-                clarity, and maintainability.
+                Production portals, operational platforms, and interfaces
+                engineered for speed, clarity, and maintainability.
               </p>
             </div>
 
@@ -78,7 +80,15 @@ export function Projects() {
               aria-label="Filter projects by category"
               className="inline-flex w-fit items-center gap-1 rounded-lg border border-zinc-200 bg-white p-1 dark:border-zinc-800 dark:bg-zinc-900"
             >
-              {(['All', 'Full Stack', 'Frontend'] as FilterType[]).map((tab) => {
+              {(
+                [
+                  "All",
+                  "Full Stack",
+                  "LLM",
+                  "Backend",
+                  "Frontend",
+                ] as FilterType[]
+              ).map((tab) => {
                 const isActive = filter === tab;
                 return (
                   <button
@@ -88,8 +98,8 @@ export function Projects() {
                     aria-pressed={isActive}
                     className={`min-h-9 rounded-md px-3.5 py-1.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${
                       isActive
-                        ? 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950'
-                        : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100'
+                        ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950"
+                        : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100"
                     }`}
                   >
                     {tab}
@@ -122,7 +132,10 @@ export function Projects() {
                     referrerPolicy="no-referrer"
                     sizes="(max-width: 768px) 100vw, 50vw"
                     onError={() =>
-                      setFailedImages((prev) => ({ ...prev, [project.id]: true }))
+                      setFailedImages((prev) => ({
+                        ...prev,
+                        [project.id]: true,
+                      }))
                     }
                     className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
                   />
@@ -151,7 +164,9 @@ export function Projects() {
                       {project.category}
                     </span>
                     <span aria-hidden="true">·</span>
-                    <span className="font-mono tabular-nums">{project.year}</span>
+                    <span className="font-mono tabular-nums">
+                      {project.year}
+                    </span>
                   </div>
 
                   <h3 className="mt-2 text-xl font-bold leading-snug tracking-tight text-zinc-950 dark:text-zinc-50">
@@ -172,7 +187,7 @@ export function Projects() {
                 <div className="mt-6">
                   {/* Unboxed typographic technology list */}
                   <p className="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                    {project.technologies.join(' · ')}
+                    {project.technologies.join(" · ")}
                   </p>
 
                   {/* Action Buttons */}
@@ -183,7 +198,10 @@ export function Projects() {
                       className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-zinc-900 px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0 cursor-pointer"
                     >
                       <span>Live Demo</span>
-                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                      <ExternalLink
+                        className="h-3.5 w-3.5"
+                        aria-hidden="true"
+                      />
                     </button>
 
                     <a
@@ -231,7 +249,9 @@ export function Projects() {
                     {selectedProject.category}
                   </span>
                   <span aria-hidden="true">·</span>
-                  <span className="font-mono tabular-nums">{selectedProject.year}</span>
+                  <span className="font-mono tabular-nums">
+                    {selectedProject.year}
+                  </span>
                 </div>
                 <button
                   type="button"
@@ -297,9 +317,9 @@ export function Projects() {
                 <div className="mt-6 border-t border-zinc-200 pt-5 dark:border-zinc-800">
                   <div className="text-xs font-medium text-zinc-500 dark:text-zinc-400">
                     <span className="font-semibold text-zinc-800 dark:text-zinc-200">
-                      Technologies:{' '}
+                      Technologies:{" "}
                     </span>
-                    {selectedProject.technologies.join(' · ')}
+                    {selectedProject.technologies.join(" · ")}
                   </div>
                 </div>
 
