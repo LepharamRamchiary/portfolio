@@ -499,6 +499,43 @@ export const portfolioData = {
 
       githubUrl: "https://github.com/LepharamRamchiary/only-backend-cicd",
     },
+    {
+      id: "disney-plus-clone",
+      title: "Disney+ Clone",
+      category: "Frontend",
+      year: "2023",
+
+      summary:
+        "A responsive Disney+ inspired streaming platform frontend featuring a modern user interface, movie collections, interactive sliders, and Firebase integration.",
+
+      description:
+        "Developed a Disney+ inspired web application using React, recreating the streaming platform's visual experience with reusable components, dynamic content presentation, and responsive layouts.",
+
+      highlights: [
+        "Developed a responsive streaming platform interface inspired by Disney+.",
+        "Integrated Firebase for backend services and authentication support.",
+        "Implemented Redux Toolkit for centralized application state management.",
+        "Used React Router for seamless navigation between application pages.",
+        "Designed reusable UI components using Styled Components.",
+        "Integrated React Slick and Slick Carousel for interactive movie sliders and content browsing.",
+      ],
+
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "Firebase",
+        "Redux Toolkit",
+        "React Router",
+        "React Slick",
+        "CSS",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "Disney+ inspired streaming platform frontend",
+
+      liveUrl: "https://disneyplus-clone-ce3ad.web.app",
+      githubUrl: "https://github.com/LepharamRamchiary/disney_clone",
+    },
   ] as ProjectItem[],
 
   education: {
