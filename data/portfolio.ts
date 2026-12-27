@@ -356,7 +356,7 @@ export const portfolioData = {
       id: "ai-healthcare",
       title: "AI Healthcare Assistant",
       category: "LLM",
-      year: "2026",
+      year: "2025",
       summary:
         "An AI-powered healthcare assistant that provides general health information, wellness advice, and symptom guidance through empathetic conversations using Google Gemini AI.",
 
@@ -388,6 +388,44 @@ export const portfolioData = {
 
       liveUrl: "https://healthcare-assistant-three.vercel.app",
       githubUrl: "https://github.com/LepharamRamchiary/healthcare_assistant",
+    },
+
+    {
+      id: "code-conversion",
+      title: "CodeConversion",
+      category: "LLM",
+      year: "2025",
+
+      summary:
+        "An AI-powered code conversion platform that translates code between multiple programming languages and provides instant code execution for supported languages using Google's Gemini API.",
+
+      description:
+        "Developed an intelligent web application that simplifies cross-language programming by leveraging Google Gemini AI to convert code while maintaining logical consistency and syntax accuracy. The platform also enables developers to execute and test code directly in the browser.",
+
+      highlights: [
+        "Developed an AI-powered code conversion platform supporting 10 programming languages.",
+        "Integrated Google Gemini API for intelligent code translation while maintaining syntax and logical consistency.",
+        "Implemented real-time code execution for JavaScript, Python, Java, and PHP.",
+        "Built an interactive interface for converting, testing, and experimenting with code across different programming languages.",
+        "Designed the platform to improve developer productivity and simplify cross-language code migration.",
+      ],
+
+      technologies: [
+        "Python",
+        "Django",
+        "JavaScript",
+        "Google Gemini API",
+        "HTML",
+        "CSS",
+        "Render",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "CodeConversion AI-powered code conversion platform",
+
+      liveUrl: "https://code-conversion-ai-agent.onrender.com",
+      githubUrl:
+        "https://github.com/LepharamRamchiary/code-conversion-ai-agent",
     },
   ] as ProjectItem[],
 
