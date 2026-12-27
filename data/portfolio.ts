@@ -1,8 +1,16 @@
 import type { StaticImageData } from "next/image";
 import developerPortraitHero from "@/src/assets/images/iam.png";
-import projectPharmacyPortal from "@/src/assets/images/project_pharmacy_portal_1797601426339.jpg";
-import projectPortfolioShowcase from "@/src/assets/images/project_portfolio_showcase_1797601424179.jpg";
-import projectFullstackCommerce from "@/src/assets/images/project_fullstack_commerce_1797601423680.jpg";
+import appc from "@/src/assets/images/appc.png";
+import blog from "@/src/assets/images/blog.png";
+import book from "@/src/assets/images/book.png";
+import cd from "@/src/assets/images/cd.png";
+import cicd from "@/src/assets/images/cicd.png";
+import codec from "@/src/assets/images/codec.png";
+import disny from "@/src/assets/images/disny.png";
+import eco from "@/src/assets/images/eco.png";
+import helthcare from "@/src/assets/images/helthcare.png";
+import rag from "@/src/assets/images/rag.png";
+import youtube from "@/src/assets/images/youtube.png"
 
 export interface SocialLink {
   label: string;
@@ -251,7 +259,7 @@ export const portfolioData = {
         "Vitest",
         "VPS Hostinger",
       ],
-      image: projectPharmacyPortal,
+      image: appc,
       imageAlt:
         "Arunachal Pradesh Pharmacy Council Verification Website displayed on a laptop",
       liveUrl: "https://www.appharmacycouncil.com",
@@ -282,7 +290,7 @@ export const portfolioData = {
         "Firebase",
         "Render",
       ],
-      image: projectPortfolioShowcase,
+      image: blog,
       imageAlt:
         "Personal portfolio website rendered on an aluminum laptop on a wooden desk",
       liveUrl: "https://developer-hub-blog.onrender.com",
@@ -314,7 +322,7 @@ export const portfolioData = {
         "Render",
       ],
 
-      image: projectFullstackCommerce,
+      image: cd,
       imageAlt:
         "Full Stack Inventory and Order Management Suite on a widescreen monitor",
       liveUrl: "https://community-guardian.onrender.com",
@@ -346,7 +354,7 @@ export const portfolioData = {
         "Docker",
       ],
 
-      image: projectFullstackCommerce,
+      image: rag,
       imageAlt:
         "Full Stack Inventory and Order Management Suite on a widescreen monitor",
       liveUrl: "https://community-guardian.onrender.com",
@@ -383,7 +391,7 @@ export const portfolioData = {
         "Vercel",
       ],
 
-      image: projectFullstackCommerce,
+      image: helthcare,
       imageAlt: "AI Healthcare Assistant conversational interface",
 
       liveUrl: "https://healthcare-assistant-three.vercel.app",
@@ -420,7 +428,7 @@ export const portfolioData = {
         "Render",
       ],
 
-      image: projectFullstackCommerce,
+      image: codec,
       imageAlt: "CodeConversion AI-powered code conversion platform",
 
       liveUrl: "https://code-conversion-ai-agent.onrender.com",
@@ -457,7 +465,7 @@ export const portfolioData = {
         "Postman",
       ],
 
-      image: projectFullstackCommerce,
+      image: book,
       imageAlt: "Book Management System RESTful API",
       githubUrl:
         "https://github.com/LepharamRamchiary/Book-management-system-API",
@@ -494,7 +502,7 @@ export const portfolioData = {
         "YAML",
       ],
 
-      image: projectFullstackCommerce,
+      image: cicd,
       imageAlt: "GitHub Actions CI/CD pipeline with AWS EC2 deployment",
 
       githubUrl: "https://github.com/LepharamRamchiary/only-backend-cicd",
@@ -530,7 +538,7 @@ export const portfolioData = {
         "CSS",
       ],
 
-      image: projectFullstackCommerce,
+      image: disny,
       imageAlt: "Disney+ inspired streaming platform frontend",
 
       liveUrl: "https://disneyplus-clone-ce3ad.web.app",
@@ -567,7 +575,7 @@ export const portfolioData = {
         "Vercel",
       ],
 
-      image: projectFullstackCommerce,
+      image: eco,
       imageAlt: "ExploreEcho travel and destination discovery website",
 
       liveUrl: "https://explore-echo-rust.vercel.app",
@@ -602,7 +610,7 @@ export const portfolioData = {
         "Netlify",
       ],
 
-      image: projectFullstackCommerce,
+      image: youtube,
       imageAlt: "YouTube Clone video streaming application",
 
       liveUrl: "https://incredible-naiad-ec220e.netlify.app",
