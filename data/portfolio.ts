@@ -536,6 +536,78 @@ export const portfolioData = {
       liveUrl: "https://disneyplus-clone-ce3ad.web.app",
       githubUrl: "https://github.com/LepharamRamchiary/disney_clone",
     },
+    {
+      id: "explore-echo",
+      title: "ExploreEcho",
+      category: "Frontend",
+      year: "2024",
+
+      summary:
+        "A travel destination discovery website showcasing attractions, local culture, cuisine, travel tips, and beautiful destination photography.",
+
+      description:
+        "Developed a responsive travel website that helps visitors explore destinations through engaging visuals and informative content. Designed an intuitive interface with dedicated sections for attractions, culture, cuisine, travel information, and visitor inquiries.",
+
+      highlights: [
+        "Developed a responsive travel and destination discovery website using React.js.",
+        "Created dedicated sections for tourist attractions, local culture, cuisine, and travel tips.",
+        "Designed an engaging visual experience with destination images and interactive UI elements.",
+        "Implemented seamless page navigation using React Router DOM.",
+        "Integrated React Icons and Font Awesome for enhanced interface design.",
+        "Built a contact form interface for handling visitor inquiries.",
+      ],
+
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "CSS",
+        "React Router DOM",
+        "React Icons",
+        "Font Awesome",
+        "Vercel",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "ExploreEcho travel and destination discovery website",
+
+      liveUrl: "https://explore-echo-rust.vercel.app",
+      githubUrl: "https://github.com/LepharamRamchiary/ExploreEcho",
+    },
+    {
+  id: "youtube-clone",
+  title: "YouTube Clone",
+  category: "Frontend",
+  year: "2024",
+
+  summary:
+    "A YouTube-inspired video streaming application that allows users to explore, search, and watch videos through an interactive interface powered by the YouTube Data API.",
+
+  description:
+    "Developed a responsive video streaming platform inspired by YouTube using React.js and Tailwind CSS. Integrated RapidAPI to fetch video data and provide users with an interactive experience for browsing, searching, and watching videos.",
+
+  highlights: [
+    "Developed a responsive YouTube-inspired video streaming interface using React.js.",
+    "Integrated RapidAPI with the YouTube Data API to fetch dynamic video content.",
+    "Implemented video search functionality for discovering relevant content.",
+    "Designed reusable UI components and responsive layouts using Tailwind CSS.",
+    "Created an interactive video browsing and playback experience.",
+    "Configured environment variables to securely manage API credentials.",
+  ],
+
+  technologies: [
+    "React.js",
+    "JavaScript",
+    "Tailwind CSS",
+    "RapidAPI",
+    "Netlify"
+  ],
+
+  image: projectFullstackCommerce,
+  imageAlt: "YouTube Clone video streaming application",
+
+  liveUrl: "https://incredible-naiad-ec220e.netlify.app",
+  githubUrl: "https://github.com/LepharamRamchiary/Youtube_Clone",
+},
   ] as ProjectItem[],
 
   education: {
