@@ -431,7 +431,7 @@ export const portfolioData = {
       id: "book-management",
       title: "Book Management System",
       category: "Backend",
-      year: "2026",
+      year: "2025",
 
       summary:
         "A RESTful API for managing book records, featuring book creation, retrieval, searching, updating, and deletion with MongoDB database integration.",
@@ -459,7 +459,82 @@ export const portfolioData = {
 
       image: projectFullstackCommerce,
       imageAlt: "Book Management System RESTful API",
-      githubUrl: "https://github.com/LepharamRamchiary/Book-management-system-API",
+      githubUrl:
+        "https://github.com/LepharamRamchiary/Book-management-system-API",
+    },
+    {
+      id: "aws-cicd-pipeline",
+      title: "CI/CD Pipeline with AWS EC2",
+      category: "Backend",
+      year: "2025",
+
+      summary:
+        "An automated CI/CD pipeline using GitHub Actions to build, test, and deploy applications to an AWS EC2 instance with PM2 process management.",
+
+      description:
+        "Implemented an automated deployment workflow that streamlines application delivery using GitHub Actions and AWS EC2. The pipeline automates code integration, testing, building, and deployment while ensuring reliable application management using PM2.",
+
+      highlights: [
+        "Configured GitHub Actions to automate continuous integration and deployment workflows.",
+        "Implemented automated linting, testing, and build processes on every code push.",
+        "Configured AWS EC2 Ubuntu server for application hosting and deployment.",
+        "Integrated PM2 for application process management and automatic restarts.",
+        "Configured environment variables using .env for secure application configuration.",
+        "Integrated NGINX as an optional reverse proxy for production deployment.",
+      ],
+
+      technologies: [
+        "GitHub Actions",
+        "AWS EC2",
+        "Ubuntu",
+        "Node.js",
+        "PM2",
+        "NGINX",
+        "Git",
+        "YAML",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "GitHub Actions CI/CD pipeline with AWS EC2 deployment",
+
+      githubUrl: "https://github.com/LepharamRamchiary/only-backend-cicd",
+    },
+    {
+      id: "disney-plus-clone",
+      title: "Disney+ Clone",
+      category: "Frontend",
+      year: "2023",
+
+      summary:
+        "A responsive Disney+ inspired streaming platform frontend featuring a modern user interface, movie collections, interactive sliders, and Firebase integration.",
+
+      description:
+        "Developed a Disney+ inspired web application using React, recreating the streaming platform's visual experience with reusable components, dynamic content presentation, and responsive layouts.",
+
+      highlights: [
+        "Developed a responsive streaming platform interface inspired by Disney+.",
+        "Integrated Firebase for backend services and authentication support.",
+        "Implemented Redux Toolkit for centralized application state management.",
+        "Used React Router for seamless navigation between application pages.",
+        "Designed reusable UI components using Styled Components.",
+        "Integrated React Slick and Slick Carousel for interactive movie sliders and content browsing.",
+      ],
+
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "Firebase",
+        "Redux Toolkit",
+        "React Router",
+        "React Slick",
+        "CSS",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "Disney+ inspired streaming platform frontend",
+
+      liveUrl: "https://disneyplus-clone-ce3ad.web.app",
+      githubUrl: "https://github.com/LepharamRamchiary/disney_clone",
     },
   ] as ProjectItem[],
 
