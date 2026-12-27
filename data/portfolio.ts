@@ -427,6 +427,40 @@ export const portfolioData = {
       githubUrl:
         "https://github.com/LepharamRamchiary/code-conversion-ai-agent",
     },
+    {
+      id: "book-management",
+      title: "Book Management System",
+      category: "Backend",
+      year: "2026",
+
+      summary:
+        "A RESTful API for managing book records, featuring book creation, retrieval, searching, updating, and deletion with MongoDB database integration.",
+
+      description:
+        "Developed a backend API for managing book collections with secure database connectivity, image storage, request rate limiting, and comprehensive API documentation. Integrated Cloudinary for image management and Redis for caching and performance optimization.",
+
+      highlights: [
+        "Developed RESTful APIs to create, retrieve, search, update, and delete book records.",
+        "Integrated MongoDB with Mongoose for efficient database management.",
+        "Implemented Cloudinary for book image uploads and cloud-based storage.",
+        "Integrated Redis for caching and improved API performance.",
+        "Implemented API rate limiting, CORS configuration, and cookie-based request handling.",
+        "Created interactive API documentation using Swagger and Postman for easy testing and integration.",
+      ],
+
+      technologies: [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "Swagger",
+        "Postman",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "Book Management System RESTful API",
+      githubUrl: "https://github.com/LepharamRamchiary/Book-management-system-API",
+    },
   ] as ProjectItem[],
 
   education: {
