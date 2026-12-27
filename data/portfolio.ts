@@ -356,7 +356,7 @@ export const portfolioData = {
       id: "ai-healthcare",
       title: "AI Healthcare Assistant",
       category: "LLM",
-      year: "2026",
+      year: "2025",
       summary:
         "An AI-powered healthcare assistant that provides general health information, wellness advice, and symptom guidance through empathetic conversations using Google Gemini AI.",
 
@@ -388,6 +388,78 @@ export const portfolioData = {
 
       liveUrl: "https://healthcare-assistant-three.vercel.app",
       githubUrl: "https://github.com/LepharamRamchiary/healthcare_assistant",
+    },
+
+    {
+      id: "code-conversion",
+      title: "CodeConversion",
+      category: "LLM",
+      year: "2025",
+
+      summary:
+        "An AI-powered code conversion platform that translates code between multiple programming languages and provides instant code execution for supported languages using Google's Gemini API.",
+
+      description:
+        "Developed an intelligent web application that simplifies cross-language programming by leveraging Google Gemini AI to convert code while maintaining logical consistency and syntax accuracy. The platform also enables developers to execute and test code directly in the browser.",
+
+      highlights: [
+        "Developed an AI-powered code conversion platform supporting 10 programming languages.",
+        "Integrated Google Gemini API for intelligent code translation while maintaining syntax and logical consistency.",
+        "Implemented real-time code execution for JavaScript, Python, Java, and PHP.",
+        "Built an interactive interface for converting, testing, and experimenting with code across different programming languages.",
+        "Designed the platform to improve developer productivity and simplify cross-language code migration.",
+      ],
+
+      technologies: [
+        "Python",
+        "Django",
+        "JavaScript",
+        "Google Gemini API",
+        "HTML",
+        "CSS",
+        "Render",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "CodeConversion AI-powered code conversion platform",
+
+      liveUrl: "https://code-conversion-ai-agent.onrender.com",
+      githubUrl:
+        "https://github.com/LepharamRamchiary/code-conversion-ai-agent",
+    },
+    {
+      id: "book-management",
+      title: "Book Management System",
+      category: "Backend",
+      year: "2026",
+
+      summary:
+        "A RESTful API for managing book records, featuring book creation, retrieval, searching, updating, and deletion with MongoDB database integration.",
+
+      description:
+        "Developed a backend API for managing book collections with secure database connectivity, image storage, request rate limiting, and comprehensive API documentation. Integrated Cloudinary for image management and Redis for caching and performance optimization.",
+
+      highlights: [
+        "Developed RESTful APIs to create, retrieve, search, update, and delete book records.",
+        "Integrated MongoDB with Mongoose for efficient database management.",
+        "Implemented Cloudinary for book image uploads and cloud-based storage.",
+        "Integrated Redis for caching and improved API performance.",
+        "Implemented API rate limiting, CORS configuration, and cookie-based request handling.",
+        "Created interactive API documentation using Swagger and Postman for easy testing and integration.",
+      ],
+
+      technologies: [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "Swagger",
+        "Postman",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "Book Management System RESTful API",
+      githubUrl: "https://github.com/LepharamRamchiary/Book-management-system-API",
     },
   ] as ProjectItem[],
 
