@@ -536,6 +536,43 @@ export const portfolioData = {
       liveUrl: "https://disneyplus-clone-ce3ad.web.app",
       githubUrl: "https://github.com/LepharamRamchiary/disney_clone",
     },
+    {
+      id: "explore-echo",
+      title: "ExploreEcho",
+      category: "Frontend",
+      year: "2024",
+
+      summary:
+        "A travel destination discovery website showcasing attractions, local culture, cuisine, travel tips, and beautiful destination photography.",
+
+      description:
+        "Developed a responsive travel website that helps visitors explore destinations through engaging visuals and informative content. Designed an intuitive interface with dedicated sections for attractions, culture, cuisine, travel information, and visitor inquiries.",
+
+      highlights: [
+        "Developed a responsive travel and destination discovery website using React.js.",
+        "Created dedicated sections for tourist attractions, local culture, cuisine, and travel tips.",
+        "Designed an engaging visual experience with destination images and interactive UI elements.",
+        "Implemented seamless page navigation using React Router DOM.",
+        "Integrated React Icons and Font Awesome for enhanced interface design.",
+        "Built a contact form interface for handling visitor inquiries.",
+      ],
+
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "CSS",
+        "React Router DOM",
+        "React Icons",
+        "Font Awesome",
+        "Vercel",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "ExploreEcho travel and destination discovery website",
+
+      liveUrl: "https://explore-echo-rust.vercel.app",
+      githubUrl: "https://github.com/LepharamRamchiary/ExploreEcho",
+    },
   ] as ProjectItem[],
 
   education: {
