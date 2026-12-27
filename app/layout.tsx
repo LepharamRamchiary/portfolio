@@ -1,6 +1,6 @@
-
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, DM_Sans, JetBrains_Mono } from "next/font/google";
+
 import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
@@ -83,6 +83,11 @@ export const metadata: Metadata = {
   creator: "Lepharam Ramchiary",
   publisher: "Lepharam Ramchiary",
 
+  // Google Search Console verification
+  verification: {
+    google: "YOUR_GOOGLE_VERIFICATION_TOKEN",
+  },
+
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -127,6 +132,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Lepharam Ramchiary | Full Stack Developer",
+
     description:
       "Full Stack Developer building modern web applications with React, Next.js, Node.js, MERN Stack, Laravel, and Django.",
 
