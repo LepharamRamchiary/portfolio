@@ -431,7 +431,7 @@ export const portfolioData = {
       id: "book-management",
       title: "Book Management System",
       category: "Backend",
-      year: "2026",
+      year: "2025",
 
       summary:
         "A RESTful API for managing book records, featuring book creation, retrieval, searching, updating, and deletion with MongoDB database integration.",
@@ -459,7 +459,45 @@ export const portfolioData = {
 
       image: projectFullstackCommerce,
       imageAlt: "Book Management System RESTful API",
-      githubUrl: "https://github.com/LepharamRamchiary/Book-management-system-API",
+      githubUrl:
+        "https://github.com/LepharamRamchiary/Book-management-system-API",
+    },
+    {
+      id: "aws-cicd-pipeline",
+      title: "CI/CD Pipeline with AWS EC2",
+      category: "Backend",
+      year: "2025",
+
+      summary:
+        "An automated CI/CD pipeline using GitHub Actions to build, test, and deploy applications to an AWS EC2 instance with PM2 process management.",
+
+      description:
+        "Implemented an automated deployment workflow that streamlines application delivery using GitHub Actions and AWS EC2. The pipeline automates code integration, testing, building, and deployment while ensuring reliable application management using PM2.",
+
+      highlights: [
+        "Configured GitHub Actions to automate continuous integration and deployment workflows.",
+        "Implemented automated linting, testing, and build processes on every code push.",
+        "Configured AWS EC2 Ubuntu server for application hosting and deployment.",
+        "Integrated PM2 for application process management and automatic restarts.",
+        "Configured environment variables using .env for secure application configuration.",
+        "Integrated NGINX as an optional reverse proxy for production deployment.",
+      ],
+
+      technologies: [
+        "GitHub Actions",
+        "AWS EC2",
+        "Ubuntu",
+        "Node.js",
+        "PM2",
+        "NGINX",
+        "Git",
+        "YAML",
+      ],
+
+      image: projectFullstackCommerce,
+      imageAlt: "GitHub Actions CI/CD pipeline with AWS EC2 deployment",
+
+      githubUrl: "https://github.com/LepharamRamchiary/only-backend-cicd",
     },
   ] as ProjectItem[],
 
