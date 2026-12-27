@@ -49,8 +49,8 @@ export interface ProjectItem {
   technologies: string[];
   image: StaticImageData;
   imageAlt: string;
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
   featured?: boolean;
 }
 

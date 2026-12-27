@@ -43,20 +43,6 @@ export function Projects() {
     };
   }, [selectedProject]);
 
-  const handleLiveDemoClick = (project: ProjectItem) => {
-    if (project.liveUrl === "#home") {
-      const el = document.getElementById("home");
-      if (el) {
-        const prefersReduced =
-          typeof window !== "undefined" &&
-          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        el.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
-      }
-      return;
-    }
-    setSelectedProject(project);
-  };
-
   return (
     <section
       id="projects"
@@ -201,29 +187,44 @@ export function Projects() {
                   </p>
 
                   {/* Action Buttons */}
-                  <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-zinc-100 pt-4 dark:border-zinc-800">
-                    <button
-                      type="button"
-                      onClick={() => handleLiveDemoClick(project)}
-                      className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-zinc-900 px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0 cursor-pointer"
-                    >
-                      <span>Live Demo</span>
-                      <ExternalLink
-                        className="h-3.5 w-3.5"
-                        aria-hidden="true"
-                      />
-                    </button>
+                  {(project.liveUrl || project.githubUrl) && (
+                    <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-zinc-100 pt-4 dark:border-zinc-800">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target={
+                            project.liveUrl.startsWith("#")
+                              ? undefined
+                              : "_blank"
+                          }
+                          rel={
+                            project.liveUrl.startsWith("#")
+                              ? undefined
+                              : "noopener noreferrer"
+                          }
+                          className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-zinc-900 px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0"
+                        >
+                          <span>Live Demo</span>
+                          <ExternalLink
+                            className="h-3.5 w-3.5"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      )}
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-zinc-300 bg-white px-4 py-2 text-xs font-semibold text-zinc-800 transition-colors duration-150 hover:border-zinc-400 hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-600 dark:hover:bg-zinc-800 whitespace-nowrap shrink-0"
-                    >
-                      <Github className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>GitHub</span>
-                    </a>
-                  </div>
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-zinc-300 bg-white px-4 py-2 text-xs font-semibold text-zinc-800 transition-colors duration-150 hover:border-zinc-400 hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-600 dark:hover:bg-zinc-800 whitespace-nowrap shrink-0"
+                        >
+                          <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>GitHub</span>
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             </article>
@@ -347,15 +348,36 @@ export function Projects() {
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
-                  <a
-                    href={selectedProject.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0"
-                  >
-                    <Github className="h-4 w-4" aria-hidden="true" />
-                    <span>View Source on GitHub</span>
-                  </a>
+                  {selectedProject.liveUrl && (
+                    <a
+                      href={selectedProject.liveUrl}
+                      target={
+                        selectedProject.liveUrl.startsWith("#")
+                          ? undefined
+                          : "_blank"
+                      }
+                      rel={
+                        selectedProject.liveUrl.startsWith("#")
+                          ? undefined
+                          : "noopener noreferrer"
+                      }
+                      className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0"
+                    >
+                      <span>Live Demo</span>
+                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
+                  {selectedProject.githubUrl && (
+                    <a
+                      href={selectedProject.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-blue-500 dark:hover:text-white whitespace-nowrap shrink-0"
+                    >
+                      <Github className="h-4 w-4" aria-hidden="true" />
+                      <span>View Source on GitHub</span>
+                    </a>
+                  )}
                   <button
                     type="button"
                     onClick={() => setSelectedProject(null)}
