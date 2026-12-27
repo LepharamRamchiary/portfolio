@@ -84,7 +84,7 @@ export const portfolioData = {
     heroHighlights: [
       { value: "1+ Years", label: "Full-Stack Production Engineering" },
       { value: "95%", label: "Peak Technical SEO Score" },
-      { value: "5+", label: "Core Frameworks & Cloud Tools" },
+      { value: "3+", label: "Core Frameworks & Cloud Tools" },
       { value: "B.Tech", label: "CSE Graduate · JEC Assam 2023" },
     ],
   },
@@ -94,8 +94,8 @@ export const portfolioData = {
       "Bridging thoughtful frontend craft with dependable backend architecture.",
     paragraphs: [
       "I am a Full Stack Web Developer passionate about turning complex operational requirements into fast, scalable, and user-friendly web applications. Across both client-facing interfaces and server-side systems, I prioritize clean code structure, predictable state management, and measurable performance.",
-      "My day-to-day engineering spans modern React and Next.js ecosystems on the frontend alongside Node.js, Express, PHP/Laravel, and Django on the backend. Beyond writing application logic, I handle relational and NoSQL database design, API integration, technical SEO optimization, and end-to-end VPS deployment using Nginx, Docker, and PM2.",
-      "Whether collaborating on enterprise web platforms or delivering public-sector verification portals, I approach every problem methodically—balancing maintainability, accessibility, and real-world reliability.",
+      "My day-to-day engineering spans modern React and Next.js ecosystems on the frontend alongside Node.js, Express, and Django on the backend. Beyond writing application logic, I handle relational and NoSQL database design, API integration, technical SEO optimization, and end-to-end VPS deployment using Nginx, Docker, and PM2.",
+      "Whether collaborating on enterprise web platforms or delivering public-sector verification portals, I approach every problem methodically-balancing maintainability, accessibility, and real-world reliability.",
     ],
     pillars: [
       {
@@ -106,12 +106,12 @@ export const portfolioData = {
       {
         title: "Backend & API Design",
         detail:
-          "Structured RESTful services and server logic using Node.js, Express.js, PHP, Laravel, and Django backed by SQL and NoSQL stores.",
+          "Structured RESTful services and server logic using Node.js, Express.js, and Django backed by SQL and NoSQL stores.",
       },
       {
         title: "Deployment & Reliability",
         detail:
-          "Linux VPS provisioning, Nginx reverse-proxy routing, SSL configuration, PM2 process management, and containerized Docker workflows.",
+          "Linux VPS provisioning, Nginx reverse-proxy routing, SSL configuration, CI/CD, PM2 process management, and containerized Docker workflows.",
       },
     ],
   },
@@ -574,40 +574,40 @@ export const portfolioData = {
       githubUrl: "https://github.com/LepharamRamchiary/ExploreEcho",
     },
     {
-  id: "youtube-clone",
-  title: "YouTube Clone",
-  category: "Frontend",
-  year: "2024",
+      id: "youtube-clone",
+      title: "YouTube Clone",
+      category: "Frontend",
+      year: "2024",
 
-  summary:
-    "A YouTube-inspired video streaming application that allows users to explore, search, and watch videos through an interactive interface powered by the YouTube Data API.",
+      summary:
+        "A YouTube-inspired video streaming application that allows users to explore, search, and watch videos through an interactive interface powered by the YouTube Data API.",
 
-  description:
-    "Developed a responsive video streaming platform inspired by YouTube using React.js and Tailwind CSS. Integrated RapidAPI to fetch video data and provide users with an interactive experience for browsing, searching, and watching videos.",
+      description:
+        "Developed a responsive video streaming platform inspired by YouTube using React.js and Tailwind CSS. Integrated RapidAPI to fetch video data and provide users with an interactive experience for browsing, searching, and watching videos.",
 
-  highlights: [
-    "Developed a responsive YouTube-inspired video streaming interface using React.js.",
-    "Integrated RapidAPI with the YouTube Data API to fetch dynamic video content.",
-    "Implemented video search functionality for discovering relevant content.",
-    "Designed reusable UI components and responsive layouts using Tailwind CSS.",
-    "Created an interactive video browsing and playback experience.",
-    "Configured environment variables to securely manage API credentials.",
-  ],
+      highlights: [
+        "Developed a responsive YouTube-inspired video streaming interface using React.js.",
+        "Integrated RapidAPI with the YouTube Data API to fetch dynamic video content.",
+        "Implemented video search functionality for discovering relevant content.",
+        "Designed reusable UI components and responsive layouts using Tailwind CSS.",
+        "Created an interactive video browsing and playback experience.",
+        "Configured environment variables to securely manage API credentials.",
+      ],
 
-  technologies: [
-    "React.js",
-    "JavaScript",
-    "Tailwind CSS",
-    "RapidAPI",
-    "Netlify"
-  ],
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "Tailwind CSS",
+        "RapidAPI",
+        "Netlify",
+      ],
 
-  image: projectFullstackCommerce,
-  imageAlt: "YouTube Clone video streaming application",
+      image: projectFullstackCommerce,
+      imageAlt: "YouTube Clone video streaming application",
 
-  liveUrl: "https://incredible-naiad-ec220e.netlify.app",
-  githubUrl: "https://github.com/LepharamRamchiary/Youtube_Clone",
-},
+      liveUrl: "https://incredible-naiad-ec220e.netlify.app",
+      githubUrl: "https://github.com/LepharamRamchiary/Youtube_Clone",
+    },
   ] as ProjectItem[],
 
   education: {
@@ -622,18 +622,18 @@ export const portfolioData = {
 
   achievements: [
     {
+      id: "sih-winner",
+      metric: "Winner",
+      title: "Smart India Hackathon 2022",
+      description:
+        "Winner of SMART INDIA HACKATHON 2022, issued by AICTE, for developing an AI-powered waste detection and robotic collection system using Machine Learning (ML), CNN-based object detection, Python, and IoT, with a mobile application built using Angular and Ionic.",
+    },
+    {
       id: "real-world-apps",
       metric: "Production",
       title: "Real-World Web Applications Deployed",
       description:
         "Architected, built, and shipped live full-stack platforms including public credential verification portals and multi-module operational dashboards.",
-    },
-    {
-      id: "seo-score",
-      metric: "97% SEO",
-      title: "97% Technical SEO Audit Score",
-      description:
-        "Engineered semantic HTML structures, metadata hierarchies, and optimized asset loading to achieve a 97% SEO score on a live professional web platform.",
     },
     {
       id: "vps-deployment",
