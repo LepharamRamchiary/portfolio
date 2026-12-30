@@ -15,6 +15,7 @@ function CategoryIcon({ icon }: { icon: SkillCategory['icon'] }) {
   }
 }
 
+// skills
 export function Skills() {
   const { skillCategories } = portfolioData;
 

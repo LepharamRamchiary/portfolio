@@ -8,6 +8,7 @@ interface RevealProps {
   delay?: number;
 }
 
+// Reveal
 export function Reveal({ children, className = '', delay = 0 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [revealed, setRevealed] = useState(false);
