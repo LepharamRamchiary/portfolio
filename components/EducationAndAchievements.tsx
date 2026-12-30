@@ -2,6 +2,7 @@ import { Award, GraduationCap } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 import { portfolioData } from '@/data/portfolio';
 
+// e&a
 export function EducationAndAchievements() {
   const { education, achievements } = portfolioData;
 

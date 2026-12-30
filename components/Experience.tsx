@@ -1,6 +1,7 @@
 import { Reveal } from '@/components/Reveal';
 import { portfolioData } from '@/data/portfolio';
 
+// experience
 export function Experience() {
   const { experiences } = portfolioData;
 

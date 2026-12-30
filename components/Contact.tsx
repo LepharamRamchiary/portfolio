@@ -34,6 +34,7 @@ const INITIAL_VALUES: FormValues = {
   message: '',
 };
 
+// contact
 export function Contact() {
   const [values, setValues] = useState<FormValues>(INITIAL_VALUES);
   const [errors, setErrors] = useState<FormErrors>({});

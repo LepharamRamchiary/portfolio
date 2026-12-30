@@ -1,6 +1,7 @@
 import { Reveal } from '@/components/Reveal';
 import { portfolioData } from '@/data/portfolio';
 
+// about
 export function About() {
   const { about } = portfolioData;
 

@@ -9,6 +9,7 @@ import { portfolioData, type ProjectItem } from "@/data/portfolio";
 
 type FilterType = "All" | "Full Stack" | "LLM" | "Backend" | "Frontend";
 
+// Project
 export function Projects() {
   const [filter, setFilter] = useState<FilterType>("All");
   const [showAllProjects, setShowAllProjects] = useState(false);
