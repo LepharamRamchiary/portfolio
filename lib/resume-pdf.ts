@@ -1,5 +1,6 @@
 import { jsPDF } from "jspdf";
 
+// resume last dec 2026 31
 const resume = {
   name: "Lepharam Ramchiary",
   role: "Full Stack Developer",
