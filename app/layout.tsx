@@ -4,6 +4,7 @@ import { Bricolage_Grotesque, DM_Sans, JetBrains_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
+// Site URL
 const SITE_URL = "https://lepharamramchiary.vercel.app";
 
 const bricolage = Bricolage_Grotesque({
@@ -27,6 +28,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+// The metadata object defines the metadata for the website, including title, description, keywords, authors, open graph data, and Twitter card data. This metadata is used by search engines and social media platforms to display information about the website.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 

@@ -5,6 +5,7 @@ import { MotionConfig } from 'motion/react';
 
 type Theme = 'light' | 'dark';
 
+// the theme context value is used to provide the current theme and a function to toggle the theme
 interface ThemeContextValue {
   theme: Theme;
   toggleTheme: () => void;

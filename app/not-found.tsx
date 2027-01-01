@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
+// The NotFound component is a React functional component that renders a 404 error page. It displays a message indicating that the requested page was not found and provides links to navigate back to the home page or explore projects. The component uses Tailwind CSS classes for styling and includes responsive design elements for different screen sizes.
 export default function NotFound() {
   return (
     <main
