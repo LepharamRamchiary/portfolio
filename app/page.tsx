@@ -8,6 +8,7 @@ import { Navbar } from '@/components/Navbar';
 import { Projects } from '@/components/Projects';
 import { Skills } from '@/components/Skills';
 
+// The metadata object defines the metadata for the website, including title, description, keywords, authors, open graph data, and Twitter card data. This metadata is used by search engines and social media platforms to display information about the website.
 export default function HomePage() {
   return (
     <div className="flex min-h-screen flex-col">
